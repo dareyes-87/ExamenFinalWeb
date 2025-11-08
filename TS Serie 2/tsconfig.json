@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    /* ----- Opciones Modernas para Navegador ----- */
+
+    // Compila a JavaScript moderno (ES6)
+    "target": "ES2015",
+
+    // ¡ESTA ES LA CLAVE!
+    // Usa el sistema de módulos estándar de JavaScript (import/export)
+    "module": "ES2015",
+
+    // ¡IMPORTANTE!
+    // Le dice a TypeScript que SÍ existen las cosas del navegador
+    // (como 'document', 'console', 'window', etc.)
+    "lib": ["ES2015", "DOM"],
+
+    // Dónde está tu código TS
+    "rootDir": "./src",
+    
+    // Dónde guardar el código JS
+    "outDir": "./dist",
+
+    /* ----- Opciones de Calidad ----- */
+    "strict": true,
+    "sourceMap": true
+  }
+}
